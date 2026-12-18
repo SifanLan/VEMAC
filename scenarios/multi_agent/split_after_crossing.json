@@ -1,0 +1,10 @@
+{
+  "extends": "base.json",
+  "name": "split_after_crossing",
+  "description": "联合任务与两条窄道巡检共存，必须在合体通行和分体并行之间安排切换。",
+  "tasks": [
+    {"id": "joint_work", "node": "summit", "duration": 5, "priority": 3, "requires": "COMBINED"},
+    {"id": "north_inspect", "node": "north", "duration": 6, "priority": 1, "requires": "SPLIT"},
+    {"id": "south_inspect", "node": "south", "duration": 6, "priority": 1, "requires": "SPLIT"}
+  ]
+}

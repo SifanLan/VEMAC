@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "scope": "public source preparation",
+  "tests_passed": 19,
+  "core_preflight": "PASS",
+  "asset_import_check_only": {
+    "robot_files_verified": 36,
+    "policy_files_verified": 3,
+    "copied": 0
+  },
+  "first_party_license": "pending selection",
+  "binary_assets_included": false
+}

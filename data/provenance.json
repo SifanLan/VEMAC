@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "purpose": "Anonymous numeric evidence for offline aggregate reproduction; no new experiment execution.",
+  "archived_sources": [
+    {
+      "file_name": "per_trial.json",
+      "sha256": "ffcf819df2d397529a4707a446a7066c85e91787ece95f5fd7b31af8e2696e0f",
+      "role": "Primary source for all nine selected mission records."
+    },
+    {
+      "file_name": "comparison_summary.json",
+      "sha256": "bf3581006ecdd4148be1891356356e01e13f647a03e6f09927129b3575c93f42",
+      "role": "Cross-check of trial identities, completion counts, successful times, request counts, and input/output token counts."
+    },
+    {
+      "file_name": "paired_metrics.csv",
+      "sha256": "6b54d1a6eff6bd5e7dfad6388670a056c0b1312707ee2c9a0d65d0e1b3a8f449",
+      "role": "Primary source for all ten selected paired-exploration records."
+    }
+  ],
+  "included_data": [
+    {
+      "path": "data/mission_trials.json",
+      "sha256": "2c18ea2c36d95b567874af9a4fa00c12ddc57ac0bb6c182f987a72ce37ebbeb8",
+      "record_count": 9,
+      "transformation": "Field selection; sim_seconds renamed stop_time_sim_s and task_success renamed mission_complete; selected verification events retain their values."
+    },
+    {
+      "path": "data/paired_exploration.csv",
+      "sha256": "c6237c0adbd03a37f716fc2fd228f49e365f25372b476ac81b45de109820f3a7",
+      "paired_condition_count": 10,
+      "episode_count": 20,
+      "transformation": "Column selection; all primary observations retained verbatim; aggregate and derived gain/difference columns recomputed by the evaluator."
+    }
+  ]
+}

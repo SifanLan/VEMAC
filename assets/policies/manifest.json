@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "policies": [
+    {
+      "file": "d1h/flat.onnx",
+      "bytes": 2142502,
+      "sha256": "1c04f07418e01e7653b6800cbc2c762f0d5c48b28221387e04d53beb3684cb01",
+      "source": "DDTRobot/ddt_ros2_control",
+      "source_relative_path": "controller/rl_controller/config/d1h/flat.onnx",
+      "license_status": "No explicit policy license supplied in inspected source material.",
+      "inputs": [
+        [
+          1,
+          33
+        ],
+        [
+          1,
+          10,
+          33
+        ]
+      ],
+      "output": [
+        1,
+        8
+      ],
+      "dtype": "float32",
+      "external_tensor_files": false
+    },
+    {
+      "file": "d1/flat_lab.onnx",
+      "bytes": 1024945,
+      "sha256": "f8a721d4f7f05777db91a70608992ad2a86fc373982758937ba2fb3d9919d21b",
+      "source": "DDTRobot/ddt_ros2_control",
+      "source_relative_path": "controller/rl_controller/config/d1/flat_lab.onnx",
+      "license_status": "No explicit policy license supplied in inspected source material.",
+      "inputs": [
+        [
+          1,
+          57
+        ],
+        [
+          1,
+          10,
+          57
+        ]
+      ],
+      "output": [
+        1,
+        16
+      ],
+      "dtype": "float32",
+      "external_tensor_files": false
+    },
+    {
+      "file": "d1/stair_np3o.onnx",
+      "bytes": 1024378,
+      "sha256": "b0ea854233f35bfa3e2e7992e46bb8658f7bf9ff6cdfc87d8783f22aac7be853",
+      "source": "supplied installed-controller policy export",
+      "source_relative_path": "opt/d1_ros2/share/rl_controller/config/d1/stair_np3o.onnx",
+      "license_status": "No explicit policy license supplied in inspected source material.",
+      "inputs": [
+        [
+          1,
+          57
+        ],
+        [
+          1,
+          10,
+          57
+        ]
+      ],
+      "output": [
+        1,
+        16
+      ],
+      "dtype": "float32",
+      "external_tensor_files": false
+    }
+  ]
+}

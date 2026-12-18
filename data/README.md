@@ -1,0 +1,9 @@
+# Archived evaluation records
+
+These files contain the numeric primary records needed for offline reproduction of the reported mission and paired-exploration tables. They contain no prompts, credentials, machine paths, or model responses.
+
+- `mission_trials.json`: all nine mission episodes, retaining model, seed, objective counts, actual simulation stop time, successful split/dock counts, selected recorded verification milestones, and request/token/retry counters. The records are a field selection from the archived `per_trial.json`. Milestone names, timestamps, actors, and objective identifiers are retained so the evaluator can verify the four milestone columns independently of the final mission flag.
+- `paired_exploration.csv`: all ten primary paired conditions from the archived `paired_metrics.csv`, retaining the original initial coverage, coverage at 120 simulation seconds, first 80% crossing time, and skill-failure counters. Derived gains and differences are deliberately recomputed by the evaluator. A blank crossing time means the target was not reached in the 120-second window; it does not mean zero seconds.
+- `provenance.json`: SHA-256 fingerprints of the archived source files, the included derived data files, and a description of the field-selection transformation. The archived `comparison_summary.json` was used to cross-check trial identities, completion counts, successful-run timing, and inference counters; it is not used as a substitute for per-run computation.
+
+Each mission backbone has all three planned seeds, including incomplete missions. The exploration records retain both the first four conditions and the six additional conditions; a same-condition repeat is excluded from the ten-condition aggregate, as in the paper. These files reproduce archived evidence. They are not a newly executed experiment or a simulator replay.

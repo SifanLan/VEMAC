@@ -1,0 +1,11 @@
+{
+  "extends": "base.json",
+  "name": "dynamic_replan",
+  "description": "运行中封闭捷径并发布高优先级巡检；事件发生前不会传入规划器。",
+  "tasks": [
+    {"id": "joint_work", "node": "summit", "duration": 5, "priority": 2, "requires": "COMBINED"},
+    {"id": "urgent_north", "node": "north", "duration": 3, "priority": 5, "requires": "SPLIT", "release": 12},
+    {"id": "south_inspect", "node": "south", "duration": 4, "priority": 1, "requires": "SPLIT", "release": 12}
+  ],
+  "hidden_events": [{"time": 7, "type": "block_edge", "edge": ["west", "east"]}]
+}

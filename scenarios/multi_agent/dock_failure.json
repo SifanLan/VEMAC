@@ -1,0 +1,6 @@
+{
+  "extends": "split_after_crossing.json",
+  "name": "dock_failure",
+  "description": "第一次锁扣确认失败。规划器只能从执行反馈获知，不能预读失败注入。",
+  "dock_failures": 1
+}

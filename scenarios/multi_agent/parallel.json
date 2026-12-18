@@ -1,0 +1,10 @@
+{
+  "extends": "base.json",
+  "name": "parallel",
+  "description": "合体代价高、B 有本地任务：检查规划器是否保留分体并行和绕行选项。",
+  "parameters": {"dock_duration": 40.0},
+  "tasks": [
+    {"id": "local_b", "node": "start_b", "duration": 15, "priority": 2, "requires": "SPLIT"},
+    {"id": "east_inspect", "node": "east", "duration": 4, "priority": 1, "requires": "ANY"}
+  ]
+}

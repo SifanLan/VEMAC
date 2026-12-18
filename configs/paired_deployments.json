@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "description": "Exact archived deployment centers and seeds for the ten primary paired-exploration conditions.",
+  "pose_components": [
+    "x_m",
+    "y_m",
+    "yaw_rad"
+  ],
+  "split_center_offset_m": 0.65,
+  "duration_sim_s": 120,
+  "inference_requests": 0,
+  "paired_metrics": {
+    "path": "data/paired_exploration.csv",
+    "sha256": "c6237c0adbd03a37f716fc2fd228f49e365f25372b476ac81b45de109820f3a7"
+  },
+  "provenance_note": "Source paths are relative archival identifiers. The numeric pose, duration, and seed were cross-checked against both morphology scenarios; condition, case ID, cohort, and seed match the bundled paired CSV. Rounded paper pose values are not used.",
+  "sources": {
+    "pilot": {
+      "manifest": "outputs/exploration_comparison/split_vs_combined_20261113_pilot/manifest.json",
+      "manifest_sha256": "2ef0d969a86eeee19b61dc64ffb98419d73289d226b3dfdc27669ffb4a7aa82e",
+      "archived_runner": "outputs/exploration_comparison/split_vs_combined_20261113_pilot/run_exploration_comparison.py",
+      "archived_runner_sha256": "e0de14dc5c37ebe6253dd01b95600b7aa73c666aa2ef3c65f895cc1b2acc3a63",
+      "wall_limit_s": 900.0,
+      "wall_limit_evidence": "archived runner --wall-limit default; the manifest does not record this setting"
+    },
+    "repeats": {
+      "manifest": "outputs/exploration_comparison/split_vs_combined_20261113_repeats/manifest.json",
+      "manifest_sha256": "502b4b97cb1c1b607c962fca2d49e4d6f31e99d9b4e59dd6e36278afe0ac94f6",
+      "archived_runner": "outputs/exploration_comparison/split_vs_combined_20261113_repeats/run_exploration_comparison.py",
+      "archived_runner_sha256": "e0de14dc5c37ebe6253dd01b95600b7aa73c666aa2ef3c65f895cc1b2acc3a63",
+      "wall_limit_s": 900.0,
+      "wall_limit_evidence": "archived runner --wall-limit default; the manifest does not record this setting"
+    },
+    "seed17": {
+      "manifest": "outputs/exploration_comparison/split_vs_combined_case3_seed17_20261113/manifest.json",
+      "manifest_sha256": "c1a832bb9cf5e34c77979179aecf236266d82cf05048ea444d709fc6ba2b508f",
+      "archived_runner": "outputs/exploration_comparison/split_vs_combined_case3_seed17_20261113/run_exploration_comparison.py",
+      "archived_runner_sha256": "a34b96c2348657256cbb5c04da334c837ee2f4d983af96b1c6783c7b6c925258",
+      "wall_limit_s": 900.0,
+      "wall_limit_evidence": "archived runner --wall-limit default; the manifest does not record this setting"
+    },
+    "additional": {
+      "manifest": "outputs/exploration_comparison/split_vs_combined_six_more_20261114_v1/manifest.json",
+      "manifest_sha256": "3c8440b4c8d0742e4548f3754c7762a7f66d304c7d24f35986f70a0d09cb64fd",
+      "archived_runner": "outputs/exploration_comparison/split_vs_combined_six_more_20261114_v1/frozen_workspace/scripts/run_exploration_comparison.py",
+      "archived_runner_sha256": "a34b96c2348657256cbb5c04da334c837ee2f4d983af96b1c6783c7b6c925258",
+      "wall_limit_s": 1800,
+      "wall_limit_evidence": "manifest.wall_limit_s and every per-trial --wall-limit command"
+    }
+  },
+  "conditions": [
+    {
+      "condition": 1,
+      "case_id": "case0",
+      "cohort": "historical",
+      "seed": 0,
+      "center_pose": [
+        1.8,
+        0.0,
+        0.0
+      ],
+      "duration_sim_s": 120.0,
+      "wall_limit_s": 900.0,
+      "source": "pilot",
+      "pose_evidence": "scenario.exploration_benchmark.deployment_pose referenced by manifest trial.scenario",
+      "source_scenarios": {
+        "combined": {
+          "path": "outputs/exploration_comparison/split_vs_combined_20261113_pilot/scenarios/case0_combined.json",
+          "sha256": "fef4e9d8fa4280bee8f66ef0b74a905cd0daff5008c8ce18a1f017489e675669"
+        },
+        "split": {
+          "path": "outputs/exploration_comparison/split_vs_combined_20261113_pilot/scenarios/case0_split.json",
+          "sha256": "c9ec59c82f98d0c712174f5947c5af1272403728307543a4036c486cae9f1204"
+        }
+      }
+    },
+    {
+      "condition": 2,
+      "case_id": "case1",
+      "cohort": "historical",
+      "seed": 0,
+      "center_pose": [
+        1.8,
+        -0.25,
+        0.08
+      ],
+      "duration_sim_s": 120.0,
+      "wall_limit_s": 900.0,
+      "source": "repeats",
+      "pose_evidence": "scenario.exploration_benchmark.deployment_pose referenced by manifest trial.scenario",
+      "source_scenarios": {
+        "split": {
+          "path": "outputs/exploration_comparison/split_vs_combined_20261113_repeats/scenarios/case1_split.json",
+          "sha256": "cd7da5b06c1c7a2f6cd188e31770bf92f86a26f2832cadf3a5858c40138b84e8"
+        },
+        "combined": {
+          "path": "outputs/exploration_comparison/split_vs_combined_20261113_repeats/scenarios/case1_combined.json",
+          "sha256": "1f66030441031f38a1673b22c3c8ba614543742e3df5b04ecaf4a06369b331e5"
+        }
+      }
+    },
+    {
+      "condition": 3,
+      "case_id": "case2",
+      "cohort": "historical",
+      "seed": 0,
+      "center_pose": [
+        1.8,
+        0.25,
+        -0.08
+      ],
+      "duration_sim_s": 120.0,
+      "wall_limit_s": 900.0,
+      "source": "repeats",
+      "pose_evidence": "scenario.exploration_benchmark.deployment_pose referenced by manifest trial.scenario",
+      "source_scenarios": {
+        "combined": {
+          "path": "outputs/exploration_comparison/split_vs_combined_20261113_repeats/scenarios/case2_combined.json",
+          "sha256": "37e779d14f33663bab235baa9fbc21cf55bfeb06022afa201a0ebbc23a07f4fd"
+        },
+        "split": {
+          "path": "outputs/exploration_comparison/split_vs_combined_20261113_repeats/scenarios/case2_split.json",
+          "sha256": "815a07b85e6f3f0aef0d265df1a7c1292ca926179b6a93b53090ef8907723838"
+        }
+      }
+    },
+    {
+      "condition": 4,
+      "case_id": "case3",
+      "cohort": "historical",
+      "seed": 17,
+      "center_pose": [
+        2.4043967819424985,
+        0.06133815542373583,
+        0.04604947743238767
+      ],
+      "duration_sim_s": 120.0,
+      "wall_limit_s": 900.0,
+      "source": "seed17",
+      "pose_evidence": "scenario.exploration_benchmark.deployment_pose referenced by manifest trial.scenario",
+      "source_scenarios": {
+        "split": {
+          "path": "outputs/exploration_comparison/split_vs_combined_case3_seed17_20261113/scenarios/case3_split.json",
+          "sha256": "d47cddc9188b6f2659518ee50a706acc56d39579999a88fc8120819e4c0026b5"
+        },
+        "combined": {
+          "path": "outputs/exploration_comparison/split_vs_combined_case3_seed17_20261113/scenarios/case3_combined.json",
+          "sha256": "c7e4f3d9e0c825d162c2f45cbb92fc644b6df3beb307577f99b36efd3505834d"
+        }
+      }
+    },
+    {
+      "condition": 5,
+      "case_id": "case4",
+      "cohort": "additional",
+      "seed": 101,
+      "center_pose": [
+        1.816230426500913,
+        -0.5610491008931726,
+        0.1265251107061111
+      ],
+      "duration_sim_s": 120.0,
+      "wall_limit_s": 1800,
+      "source": "additional",
+      "pose_evidence": "manifest trial.deployment_pose and scenario.exploration_benchmark.deployment_pose",
+      "source_scenarios": {
+        "combined": {
+          "path": "outputs/exploration_comparison/split_vs_combined_six_more_20261114_v1/scenarios/case4_combined.json",
+          "sha256": "36bc040c9a5c73a49a1273bfc7beeb15232b73f0e9978b50212b35efb3ec792c"
+        },
+        "split": {
+          "path": "outputs/exploration_comparison/split_vs_combined_six_more_20261114_v1/scenarios/case4_split.json",
+          "sha256": "9a61b4f297457b3c8360595592010e5a00c2d83c81c2ad29b7c6bb403b412919"
+        }
+      }
+    },
+    {
+      "condition": 6,
+      "case_id": "case5",
+      "cohort": "additional",
+      "seed": 102,
+      "center_pose": [
+        1.7296342412774168,
+        0.5231930574152447,
+        -0.11303141776143329
+      ],
+      "duration_sim_s": 120.0,
+      "wall_limit_s": 1800,
+      "source": "additional",
+      "pose_evidence": "manifest trial.deployment_pose and scenario.exploration_benchmark.deployment_pose",
+      "source_scenarios": {
+        "split": {
+          "path": "outputs/exploration_comparison/split_vs_combined_six_more_20261114_v1/scenarios/case5_split.json",
+          "sha256": "85fdaf7ce8fa98ef6587a279a7d19160b03b474fb4edcd904f9cfda69126d8bb"
+        },
+        "combined": {
+          "path": "outputs/exploration_comparison/split_vs_combined_six_more_20261114_v1/scenarios/case5_combined.json",
+          "sha256": "58c2b2a38a31bbdda5396db25499d754d61ab6e55cbed3b8e8d53ce269a70706"
+        }
+      }
+    },
+    {
+      "condition": 7,
+      "case_id": "case6",
+      "cohort": "additional",
+      "seed": 103,
+      "center_pose": [
+        2.495810024014555,
+        -0.2587403447416303,
+        0.10188470341002365
+      ],
+      "duration_sim_s": 120.0,
+      "wall_limit_s": 1800,
+      "source": "additional",
+      "pose_evidence": "manifest trial.deployment_pose and scenario.exploration_benchmark.deployment_pose",
+      "source_scenarios": {
+        "combined": {
+          "path": "outputs/exploration_comparison/split_vs_combined_six_more_20261114_v1/scenarios/case6_combined.json",
+          "sha256": "5407ae85097b28a57c23560c74023bca68c0e5f8d2ed32cd48f0cc138187ab1a"
+        },
+        "split": {
+          "path": "outputs/exploration_comparison/split_vs_combined_six_more_20261114_v1/scenarios/case6_split.json",
+          "sha256": "47443b0420f821704446c2a58317bceae663e2a1b7355dfc6b97d0e34e20416f"
+        }
+      }
+    },
+    {
+      "condition": 8,
+      "case_id": "case7",
+      "cohort": "additional",
+      "seed": 104,
+      "center_pose": [
+        2.491992186038991,
+        0.32437273740451456,
+        -0.05680947052633162
+      ],
+      "duration_sim_s": 120.0,
+      "wall_limit_s": 1800,
+      "source": "additional",
+      "pose_evidence": "manifest trial.deployment_pose and scenario.exploration_benchmark.deployment_pose",
+      "source_scenarios": {
+        "split": {
+          "path": "outputs/exploration_comparison/split_vs_combined_six_more_20261114_v1/scenarios/case7_split.json",
+          "sha256": "4c205ec06b4ddea2daff8af78b56b1d5f48667be881b9d1c4a92b18af81d59da"
+        },
+        "combined": {
+          "path": "outputs/exploration_comparison/split_vs_combined_six_more_20261114_v1/scenarios/case7_combined.json",
+          "sha256": "b353be27cfc36c7706476c876771eacd3e306cf69757b195f5ce944cb9f8c069"
+        }
+      }
+    },
+    {
+      "condition": 9,
+      "case_id": "case8",
+      "cohort": "additional",
+      "seed": 105,
+      "center_pose": [
+        2.4756198698152985,
+        -0.5301762706328592,
+        0.10907236599059975
+      ],
+      "duration_sim_s": 120.0,
+      "wall_limit_s": 1800,
+      "source": "additional",
+      "pose_evidence": "manifest trial.deployment_pose and scenario.exploration_benchmark.deployment_pose",
+      "source_scenarios": {
+        "combined": {
+          "path": "outputs/exploration_comparison/split_vs_combined_six_more_20261114_v1/scenarios/case8_combined.json",
+          "sha256": "7235e06bade7d43e67f259a9f4b238aa4dab14691f22a0b1fc05481bd369316c"
+        },
+        "split": {
+          "path": "outputs/exploration_comparison/split_vs_combined_six_more_20261114_v1/scenarios/case8_split.json",
+          "sha256": "72a01c99fef2f5db13eb338b091abc18c0da827f132a83d317507bb0e7d340f9"
+        }
+      }
+    },
+    {
+      "condition": 10,
+      "case_id": "case9",
+      "cohort": "additional",
+      "seed": 106,
+      "center_pose": [
+        2.4421367466124986,
+        0.5802215121377065,
+        -0.1283236323629348
+      ],
+      "duration_sim_s": 120.0,
+      "wall_limit_s": 1800,
+      "source": "additional",
+      "pose_evidence": "manifest trial.deployment_pose and scenario.exploration_benchmark.deployment_pose",
+      "source_scenarios": {
+        "split": {
+          "path": "outputs/exploration_comparison/split_vs_combined_six_more_20261114_v1/scenarios/case9_split.json",
+          "sha256": "800bf2332236154210eb8aa40d8d20f9d6459ab0b02ce56fa49ad1e9b4c03551"
+        },
+        "combined": {
+          "path": "outputs/exploration_comparison/split_vs_combined_six_more_20261114_v1/scenarios/case9_combined.json",
+          "sha256": "a75919ddcb49be648e594f3bf52e4392094c8a35788a7dfce0203bf69594381f"
+        }
+      }
+    }
+  ]
+}

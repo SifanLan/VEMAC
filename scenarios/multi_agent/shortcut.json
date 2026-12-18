@@ -1,0 +1,8 @@
+{
+  "extends": "base.json",
+  "name": "shortcut",
+  "description": "同一东区巡检任务既可分体绕行，也可合体走高障碍捷径；无需强制合体的任务，选择由代价决定。",
+  "tasks": [
+    {"id": "east_inspect", "node": "east", "duration": 3, "priority": 1, "requires": "ANY"}
+  ]
+}

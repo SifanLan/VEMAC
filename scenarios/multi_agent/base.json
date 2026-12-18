@@ -1,0 +1,33 @@
+{
+  "name": "base",
+  "description": "已知地图、理想定位；图节点为可容纳两台机器人的停靠区。长度单位米，时间单位秒。",
+  "graph": {
+    "nodes": {
+      "start_a": {"xy": [0, -3], "label": "A 起点"},
+      "start_b": {"xy": [0, 3], "label": "B 起点"},
+      "west": {"xy": [3, 0], "dock": true, "split": true, "label": "西会合区"},
+      "detour_w": {"xy": [3, 10], "label": "绕行西段"},
+      "detour_e": {"xy": [8, 10], "label": "绕行东段"},
+      "east": {"xy": [8, 0], "dock": true, "split": true, "label": "东分合区"},
+      "north": {"xy": [11, 3], "label": "窄道巡检点 N"},
+      "south": {"xy": [11, -3], "label": "窄道巡检点 S"},
+      "summit": {"xy": [13, 0], "label": "联合作业点"}
+    },
+    "edges": [
+      {"a": "start_a", "b": "west", "requires": "ANY"},
+      {"a": "start_b", "b": "west", "requires": "ANY"},
+      {"a": "west", "b": "east", "requires": "COMBINED", "label": "高障碍捷径（能力假设）"},
+      {"a": "west", "b": "detour_w", "requires": "ANY"},
+      {"a": "detour_w", "b": "detour_e", "requires": "ANY"},
+      {"a": "detour_e", "b": "east", "requires": "ANY"},
+      {"a": "east", "b": "north", "requires": "SPLIT", "label": "仅分体可通过"},
+      {"a": "east", "b": "south", "requires": "SPLIT", "label": "仅分体可通过"},
+      {"a": "east", "b": "summit", "requires": "COMBINED"}
+    ]
+  },
+  "robots": {"A": "start_a", "B": "start_b"},
+  "parameters": {"split_speed": 1.0, "combined_speed": 0.9, "dock_duration": 4.0, "split_duration": 3.0, "skill_timeout": 180.0},
+  "tasks": [],
+  "hidden_events": [],
+  "dock_failures": 0
+}

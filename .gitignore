@@ -1,0 +1,59 @@
+# Credentials and local configuration.
+.env
+*.env
+.env.*
+env.*
+*_api.env
+*.pem
+*.key
+secrets/
+.secrets/
+.credentials/
+!.env.example
+
+# Python environments, bytecode, and tool caches.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.cache/
+cache/
+*.egg-info/
+build/
+dist/
+
+# Generated experiment output, logs, and recordings.
+outputs/
+results/
+logs/
+*.log
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.etli
+
+# Separately obtained detector weights and locomotion networks.
+/assets/models/
+*.onnx
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# Locally imported robot assets and simulator caches. Keep the manifest public.
+/source/ddt_lab/data/robots/*
+!/source/ddt_lab/data/robots/MANIFEST.json
+*.urdf
+*.[sS][tT][lL]
+*.usd
+*.usda
+*.usdc

@@ -1,0 +1,603 @@
+{
+  "schema_version": 1,
+  "horizon_sim_s": 1200.0,
+  "trials": [
+    {
+      "run_id": "r01_openai_seed0",
+      "model": "gpt-6.1-terra",
+      "seed": 0,
+      "mission_complete": true,
+      "tasks_completed": 3,
+      "tasks_total": 3,
+      "stop_time_sim_s": 515.52,
+      "stop_reason": "completed",
+      "split_successes": 2,
+      "dock_successes": 2,
+      "milestones": [
+        {
+          "milestone": "initial_split_verified",
+          "time": 42.54
+        },
+        {
+          "milestone": "initial_mapping_qualified",
+          "time": 88.96
+        },
+        {
+          "milestone": "initial_redock_verified",
+          "time": 157.14
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 157.14,
+          "stage_id": "room_mapping"
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 221.9,
+          "stage_id": "platform_reached"
+        },
+        {
+          "milestone": "corridor_split_completed",
+          "time": 313.5
+        },
+        {
+          "milestone": "module_corner_passed",
+          "time": 347.74,
+          "actor": "A"
+        },
+        {
+          "milestone": "module_corner_passed",
+          "time": 395.42,
+          "actor": "B"
+        },
+        {
+          "milestone": "exit_redock_verified",
+          "time": 465.64
+        },
+        {
+          "milestone": "final_door_crossed",
+          "time": 482.74
+        },
+        {
+          "milestone": "destination_room_entered",
+          "time": 487.04,
+          "actor": "AB"
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 515.52,
+          "stage_id": "terminal_room_observed"
+        }
+      ],
+      "api": {
+        "requests": 58,
+        "input_tokens": 1191373,
+        "cached_input_tokens": 201427,
+        "output_tokens": 5006,
+        "incomplete_responses": 0,
+        "incomplete_retries": 0,
+        "incomplete_recoveries": 0,
+        "transport_retries": 0,
+        "transport_recoveries": 0
+      }
+    },
+    {
+      "run_id": "r01_qwen_seed0",
+      "model": "qwen3.8-flash",
+      "seed": 0,
+      "mission_complete": true,
+      "tasks_completed": 3,
+      "tasks_total": 3,
+      "stop_time_sim_s": 875.44,
+      "stop_reason": "completed",
+      "split_successes": 2,
+      "dock_successes": 2,
+      "milestones": [
+        {
+          "milestone": "initial_split_verified",
+          "time": 136.22
+        },
+        {
+          "milestone": "initial_mapping_qualified",
+          "time": 215.96
+        },
+        {
+          "milestone": "initial_redock_verified",
+          "time": 305.06
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 305.06,
+          "stage_id": "room_mapping"
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 390.88,
+          "stage_id": "platform_reached"
+        },
+        {
+          "milestone": "corridor_split_completed",
+          "time": 533.98
+        },
+        {
+          "milestone": "module_corner_passed",
+          "time": 617.06,
+          "actor": "A"
+        },
+        {
+          "milestone": "module_corner_passed",
+          "time": 765.96,
+          "actor": "B"
+        },
+        {
+          "milestone": "exit_redock_verified",
+          "time": 830.44
+        },
+        {
+          "milestone": "final_door_crossed",
+          "time": 859.2
+        },
+        {
+          "milestone": "destination_room_entered",
+          "time": 863.76,
+          "actor": "AB"
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 875.44,
+          "stage_id": "terminal_room_observed"
+        }
+      ],
+      "api": {
+        "requests": 88,
+        "input_tokens": 2064538,
+        "cached_input_tokens": 462080,
+        "output_tokens": 83937,
+        "incomplete_responses": 9,
+        "incomplete_retries": 9,
+        "incomplete_recoveries": 9,
+        "transport_retries": 0,
+        "transport_recoveries": 0
+      }
+    },
+    {
+      "run_id": "r01_deepseek_seed0",
+      "model": "deepseek-flash",
+      "seed": 0,
+      "mission_complete": true,
+      "tasks_completed": 3,
+      "tasks_total": 3,
+      "stop_time_sim_s": 569.16,
+      "stop_reason": "completed",
+      "split_successes": 2,
+      "dock_successes": 2,
+      "milestones": [
+        {
+          "milestone": "initial_split_verified",
+          "time": 63.28
+        },
+        {
+          "milestone": "initial_mapping_qualified",
+          "time": 122.6
+        },
+        {
+          "milestone": "initial_redock_verified",
+          "time": 230.04
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 230.04,
+          "stage_id": "room_mapping"
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 282.76,
+          "stage_id": "platform_reached"
+        },
+        {
+          "milestone": "corridor_split_completed",
+          "time": 377.66
+        },
+        {
+          "milestone": "module_corner_passed",
+          "time": 424.28,
+          "actor": "A"
+        },
+        {
+          "milestone": "module_corner_passed",
+          "time": 481.32,
+          "actor": "B"
+        },
+        {
+          "milestone": "exit_redock_verified",
+          "time": 536.16
+        },
+        {
+          "milestone": "final_door_crossed",
+          "time": 555.9
+        },
+        {
+          "milestone": "destination_room_entered",
+          "time": 560.06,
+          "actor": "AB"
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 569.16,
+          "stage_id": "terminal_room_observed"
+        }
+      ],
+      "api": {
+        "requests": 68,
+        "input_tokens": 1496341,
+        "cached_input_tokens": 233600,
+        "output_tokens": 27268,
+        "incomplete_responses": 0,
+        "incomplete_retries": 0,
+        "incomplete_recoveries": 0,
+        "transport_retries": 0,
+        "transport_recoveries": 0
+      }
+    },
+    {
+      "run_id": "r02_qwen_seed1",
+      "model": "qwen3.8-flash",
+      "seed": 1,
+      "mission_complete": false,
+      "tasks_completed": 2,
+      "tasks_total": 3,
+      "stop_time_sim_s": 1200.0,
+      "stop_reason": "horizon",
+      "split_successes": 1,
+      "dock_successes": 1,
+      "milestones": [
+        {
+          "milestone": "initial_split_verified",
+          "time": 98.92
+        },
+        {
+          "milestone": "initial_mapping_qualified",
+          "time": 181.4
+        },
+        {
+          "milestone": "initial_redock_verified",
+          "time": 273.34
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 273.34,
+          "stage_id": "room_mapping"
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 344.22,
+          "stage_id": "platform_reached"
+        }
+      ],
+      "api": {
+        "requests": 109,
+        "input_tokens": 2094595,
+        "cached_input_tokens": 343040,
+        "output_tokens": 69790,
+        "incomplete_responses": 1,
+        "incomplete_retries": 1,
+        "incomplete_recoveries": 1,
+        "transport_retries": 0,
+        "transport_recoveries": 0
+      }
+    },
+    {
+      "run_id": "r02_deepseek_seed1",
+      "model": "deepseek-flash",
+      "seed": 1,
+      "mission_complete": false,
+      "tasks_completed": 2,
+      "tasks_total": 3,
+      "stop_time_sim_s": 1200.0,
+      "stop_reason": "horizon",
+      "split_successes": 2,
+      "dock_successes": 1,
+      "milestones": [
+        {
+          "milestone": "initial_split_verified",
+          "time": 64.9
+        },
+        {
+          "milestone": "initial_mapping_qualified",
+          "time": 121.88
+        },
+        {
+          "milestone": "initial_redock_verified",
+          "time": 214.06
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 214.06,
+          "stage_id": "room_mapping"
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 266.1,
+          "stage_id": "platform_reached"
+        }
+      ],
+      "api": {
+        "requests": 82,
+        "input_tokens": 1828197,
+        "cached_input_tokens": 280192,
+        "output_tokens": 19477,
+        "incomplete_responses": 0,
+        "incomplete_retries": 0,
+        "incomplete_recoveries": 0,
+        "transport_retries": 0,
+        "transport_recoveries": 0
+      }
+    },
+    {
+      "run_id": "r02_openai_seed1",
+      "model": "gpt-6.1-terra",
+      "seed": 1,
+      "mission_complete": true,
+      "tasks_completed": 3,
+      "tasks_total": 3,
+      "stop_time_sim_s": 518.04,
+      "stop_reason": "completed",
+      "split_successes": 2,
+      "dock_successes": 2,
+      "milestones": [
+        {
+          "milestone": "initial_split_verified",
+          "time": 73.16
+        },
+        {
+          "milestone": "initial_mapping_qualified",
+          "time": 122.16
+        },
+        {
+          "milestone": "initial_redock_verified",
+          "time": 215.28
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 215.28,
+          "stage_id": "room_mapping"
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 269.56,
+          "stage_id": "platform_reached"
+        },
+        {
+          "milestone": "corridor_split_completed",
+          "time": 356.18
+        },
+        {
+          "milestone": "module_corner_passed",
+          "time": 393.34,
+          "actor": "A"
+        },
+        {
+          "milestone": "module_corner_passed",
+          "time": 440.44,
+          "actor": "B"
+        },
+        {
+          "milestone": "exit_redock_verified",
+          "time": 490.78
+        },
+        {
+          "milestone": "final_door_crossed",
+          "time": 505.16
+        },
+        {
+          "milestone": "destination_room_entered",
+          "time": 507.14,
+          "actor": "AB"
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 518.04,
+          "stage_id": "terminal_room_observed"
+        }
+      ],
+      "api": {
+        "requests": 65,
+        "input_tokens": 1249429,
+        "cached_input_tokens": 216345,
+        "output_tokens": 5503,
+        "incomplete_responses": 0,
+        "incomplete_retries": 0,
+        "incomplete_recoveries": 0,
+        "transport_retries": 3,
+        "transport_recoveries": 3
+      }
+    },
+    {
+      "run_id": "r03_deepseek_seed2",
+      "model": "deepseek-flash",
+      "seed": 2,
+      "mission_complete": true,
+      "tasks_completed": 3,
+      "tasks_total": 3,
+      "stop_time_sim_s": 763.82,
+      "stop_reason": "completed",
+      "split_successes": 2,
+      "dock_successes": 2,
+      "milestones": [
+        {
+          "milestone": "initial_split_verified",
+          "time": 66.5
+        },
+        {
+          "milestone": "initial_mapping_qualified",
+          "time": 109.7
+        },
+        {
+          "milestone": "initial_redock_verified",
+          "time": 200.24
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 200.24,
+          "stage_id": "room_mapping"
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 246.54,
+          "stage_id": "platform_reached"
+        },
+        {
+          "milestone": "corridor_split_completed",
+          "time": 339.04
+        },
+        {
+          "milestone": "module_corner_passed",
+          "time": 401.16,
+          "actor": "A"
+        },
+        {
+          "milestone": "module_corner_passed",
+          "time": 456.6,
+          "actor": "B"
+        },
+        {
+          "milestone": "exit_redock_verified",
+          "time": 727.56
+        },
+        {
+          "milestone": "final_door_crossed",
+          "time": 742.54
+        },
+        {
+          "milestone": "destination_room_entered",
+          "time": 745.18,
+          "actor": "AB"
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 763.82,
+          "stage_id": "terminal_room_observed"
+        }
+      ],
+      "api": {
+        "requests": 73,
+        "input_tokens": 1628033,
+        "cached_input_tokens": 251520,
+        "output_tokens": 30882,
+        "incomplete_responses": 0,
+        "incomplete_retries": 0,
+        "incomplete_recoveries": 0,
+        "transport_retries": 0,
+        "transport_recoveries": 0
+      }
+    },
+    {
+      "run_id": "r03_openai_seed2",
+      "model": "gpt-6.1-terra",
+      "seed": 2,
+      "mission_complete": false,
+      "tasks_completed": 2,
+      "tasks_total": 3,
+      "stop_time_sim_s": 1200.0,
+      "stop_reason": "horizon",
+      "split_successes": 1,
+      "dock_successes": 1,
+      "milestones": [
+        {
+          "milestone": "initial_split_verified",
+          "time": 63.24
+        },
+        {
+          "milestone": "initial_mapping_qualified",
+          "time": 131.4
+        },
+        {
+          "milestone": "initial_redock_verified",
+          "time": 217.64
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 217.64,
+          "stage_id": "room_mapping"
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 270.46,
+          "stage_id": "platform_reached"
+        }
+      ],
+      "api": {
+        "requests": 71,
+        "input_tokens": 1298312,
+        "cached_input_tokens": 249885,
+        "output_tokens": 5294,
+        "incomplete_responses": 0,
+        "incomplete_retries": 0,
+        "incomplete_recoveries": 0,
+        "transport_retries": 0,
+        "transport_recoveries": 0
+      }
+    },
+    {
+      "run_id": "r03_qwen_seed2",
+      "model": "qwen3.8-flash",
+      "seed": 2,
+      "mission_complete": false,
+      "tasks_completed": 2,
+      "tasks_total": 3,
+      "stop_time_sim_s": 891.68,
+      "stop_reason": "model_unavailable",
+      "split_successes": 2,
+      "dock_successes": 1,
+      "milestones": [
+        {
+          "milestone": "initial_split_verified",
+          "time": 82.54
+        },
+        {
+          "milestone": "initial_mapping_qualified",
+          "time": 328.22
+        },
+        {
+          "milestone": "initial_redock_verified",
+          "time": 428.54
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 428.54,
+          "stage_id": "room_mapping"
+        },
+        {
+          "milestone": "stage_completed",
+          "time": 483.46,
+          "stage_id": "platform_reached"
+        },
+        {
+          "milestone": "corridor_split_completed",
+          "time": 603.62
+        },
+        {
+          "milestone": "module_corner_passed",
+          "time": 668.64,
+          "actor": "A"
+        },
+        {
+          "milestone": "module_corner_passed",
+          "time": 709.3,
+          "actor": "B"
+        }
+      ],
+      "api": {
+        "requests": 120,
+        "input_tokens": 2801435,
+        "cached_input_tokens": 486400,
+        "output_tokens": 103393,
+        "incomplete_responses": 4,
+        "incomplete_retries": 4,
+        "incomplete_recoveries": 4,
+        "transport_retries": 0,
+        "transport_recoveries": 0
+      }
+    }
+  ]
+}

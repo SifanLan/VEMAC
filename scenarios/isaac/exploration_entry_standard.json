@@ -1,0 +1,541 @@
+{
+  "name": "isaac_exploration_entry_standard",
+  "description": "AB从门外进入、观测确认分体空间、双单体协作探索的有界室内试验场。",
+  "initial_mode": "COMBINED",
+  "spawn_poses": {
+    "A": [
+      -1.45,
+      0.0,
+      0.0
+    ],
+    "B": [
+      -2.55,
+      0.0,
+      0.0
+    ],
+    "AB": [
+      -2.0,
+      0.0,
+      0.0
+    ]
+  },
+  "spawn_heights": {
+    "A": 0.48,
+    "B": 0.48,
+    "AB": 0.6
+  },
+  "d1h_profile": "flat",
+  "d1_profile": "flat_lab",
+  "graph": {
+    "nodes": {
+      "deployment": {
+        "xy": [
+          -2.0,
+          0.0
+        ],
+        "yaw": 0.0,
+        "label": "deployment origin",
+        "support_z": 0.0
+      }
+    },
+    "edges": []
+  },
+  "robots": {
+    "A": "deployment",
+    "B": "deployment"
+  },
+  "tasks": [],
+  "inspection_catalogue": [],
+  "inspection_targets": [],
+  "support_surfaces": [],
+  "task_intent": "从AB状态沿部署朝向进入未知建筑。只根据机载观测确认门口和可分离空间，再按可达未知前沿安排分体探索。共享A/B的地图增量和证据，避免重复探索；完成情况依据已观测前沿，不得读取场景墙体、房间坐标或隐藏总面积。本阶段采用理想map定位，不声称已接入真实激光惯性SLAM。",
+  "perception": {
+    "enabled": true,
+    "sample_period": 0.5,
+    "max_range": 5.0,
+    "rgb": true,
+    "width": 640,
+    "height": 480,
+    "camera_pitch_degrees": 8.0,
+    "camera_offset": [
+      0.1,
+      0.0,
+      0.25
+    ],
+    "horizontal_fov_degrees": 75.0,
+    "depth_geometry": true,
+    "flat_ground_prior": true,
+    "grid_resolution": 0.2,
+    "evidence_ttl": 15.0,
+    "ground_z": 0.0,
+    "obstacle_min_height": 0.12
+  },
+  "exploration": {
+    "enabled": true,
+    "resolution": 0.2,
+    "deployment_heading_rad": 0.0,
+    "localization": "ideal_map_pose_common_AB_start",
+    "maximum_episode_seconds": 420.0,
+    "minimum_frontier_gain": 5,
+    "frontier_goal_separation_m": 1.8,
+    "frontier_goal_spacing_m": 0.6,
+    "minimum_split_clearance_m": 1.2,
+    "scope": "observed_mapping_and_exploration_not_LIO_or_distributed_SLAM"
+  },
+  "parameters": {
+    "split_speed": 0.3,
+    "combined_speed": 0.25,
+    "skill_timeout": 120.0,
+    "position_tolerance": 0.16,
+    "yaw_tolerance": 0.2,
+    "settle_speed": 0.15,
+    "settle_yaw_rate": 0.25,
+    "settle_duration": 0.3,
+    "minimum_separation": 0.6
+  },
+  "obstacles": [
+    {
+      "name": "courtyard_rear",
+      "center": [
+        -3.5,
+        0.0,
+        1.1
+      ],
+      "size": [
+        0.2,
+        4.2,
+        2.2
+      ],
+      "color": [
+        0.33,
+        0.39,
+        0.45
+      ]
+    },
+    {
+      "name": "courtyard_side_-1",
+      "center": [
+        -1.75,
+        -2.0,
+        1.1
+      ],
+      "size": [
+        3.5,
+        0.2,
+        2.2
+      ],
+      "color": [
+        0.33,
+        0.39,
+        0.45
+      ]
+    },
+    {
+      "name": "entrance_wall_-1",
+      "center": [
+        0.0,
+        -3.03,
+        1.25
+      ],
+      "size": [
+        0.2,
+        3.94,
+        2.5
+      ],
+      "color": [
+        0.54,
+        0.59,
+        0.63
+      ]
+    },
+    {
+      "name": "door_jamb_-1",
+      "center": [
+        -0.035,
+        -0.98,
+        1.1
+      ],
+      "size": [
+        0.27,
+        0.16,
+        2.2
+      ],
+      "color": [
+        0.12,
+        0.28,
+        0.4
+      ]
+    },
+    {
+      "name": "outer_side_-1",
+      "center": [
+        6.0,
+        -5.0,
+        1.25
+      ],
+      "size": [
+        12.2,
+        0.2,
+        2.5
+      ],
+      "color": [
+        0.54,
+        0.59,
+        0.63
+      ]
+    },
+    {
+      "name": "courtyard_side_1",
+      "center": [
+        -1.75,
+        2.0,
+        1.1
+      ],
+      "size": [
+        3.5,
+        0.2,
+        2.2
+      ],
+      "color": [
+        0.33,
+        0.39,
+        0.45
+      ]
+    },
+    {
+      "name": "entrance_wall_1",
+      "center": [
+        0.0,
+        3.03,
+        1.25
+      ],
+      "size": [
+        0.2,
+        3.94,
+        2.5
+      ],
+      "color": [
+        0.54,
+        0.59,
+        0.63
+      ]
+    },
+    {
+      "name": "door_jamb_1",
+      "center": [
+        -0.035,
+        0.98,
+        1.1
+      ],
+      "size": [
+        0.27,
+        0.16,
+        2.2
+      ],
+      "color": [
+        0.12,
+        0.28,
+        0.4
+      ]
+    },
+    {
+      "name": "outer_side_1",
+      "center": [
+        6.0,
+        5.0,
+        1.25
+      ],
+      "size": [
+        12.2,
+        0.2,
+        2.5
+      ],
+      "color": [
+        0.54,
+        0.59,
+        0.63
+      ]
+    },
+    {
+      "name": "door_lintel",
+      "center": [
+        -0.035,
+        0.0,
+        2.35
+      ],
+      "size": [
+        0.27,
+        2.12,
+        0.3
+      ],
+      "color": [
+        0.12,
+        0.28,
+        0.4
+      ]
+    },
+    {
+      "name": "outer_back",
+      "center": [
+        12.0,
+        0.0,
+        1.25
+      ],
+      "size": [
+        0.2,
+        10.2,
+        2.5
+      ],
+      "color": [
+        0.54,
+        0.59,
+        0.63
+      ]
+    },
+    {
+      "name": "hall_partition_-1",
+      "center": [
+        4.0,
+        -3.05,
+        1.1
+      ],
+      "size": [
+        0.2,
+        3.9,
+        2.2
+      ],
+      "color": [
+        0.42,
+        0.5,
+        0.56
+      ]
+    },
+    {
+      "name": "room_partition_near_-1",
+      "center": [
+        5.5,
+        -1.1,
+        1.1
+      ],
+      "size": [
+        3.0,
+        0.2,
+        2.2
+      ],
+      "color": [
+        0.42,
+        0.5,
+        0.56
+      ]
+    },
+    {
+      "name": "room_partition_far_-1",
+      "center": [
+        10.5,
+        -1.1,
+        1.1
+      ],
+      "size": [
+        3.0,
+        0.2,
+        2.2
+      ],
+      "color": [
+        0.42,
+        0.5,
+        0.56
+      ]
+    },
+    {
+      "name": "hall_partition_1",
+      "center": [
+        4.0,
+        3.05,
+        1.1
+      ],
+      "size": [
+        0.2,
+        3.9,
+        2.2
+      ],
+      "color": [
+        0.42,
+        0.5,
+        0.56
+      ]
+    },
+    {
+      "name": "room_partition_near_1",
+      "center": [
+        5.5,
+        1.1,
+        1.1
+      ],
+      "size": [
+        3.0,
+        0.2,
+        2.2
+      ],
+      "color": [
+        0.42,
+        0.5,
+        0.56
+      ]
+    },
+    {
+      "name": "room_partition_far_1",
+      "center": [
+        10.5,
+        1.1,
+        1.1
+      ],
+      "size": [
+        3.0,
+        0.2,
+        2.2
+      ],
+      "color": [
+        0.42,
+        0.5,
+        0.56
+      ]
+    },
+    {
+      "name": "hall_cabinet_north",
+      "center": [
+        2.0,
+        3.9,
+        0.65
+      ],
+      "size": [
+        1.15,
+        0.7,
+        1.3
+      ],
+      "color": [
+        0.28,
+        0.38,
+        0.44
+      ]
+    },
+    {
+      "name": "hall_cabinet_south",
+      "center": [
+        2.0,
+        -3.9,
+        0.65
+      ],
+      "size": [
+        1.15,
+        0.7,
+        1.3
+      ],
+      "color": [
+        0.28,
+        0.38,
+        0.44
+      ]
+    },
+    {
+      "name": "north_equipment",
+      "center": [
+        10.3,
+        3.8,
+        0.65
+      ],
+      "size": [
+        1.2,
+        0.8,
+        1.3
+      ],
+      "color": [
+        0.27,
+        0.4,
+        0.45
+      ]
+    },
+    {
+      "name": "south_equipment",
+      "center": [
+        10.3,
+        -3.8,
+        0.65
+      ],
+      "size": [
+        1.2,
+        0.8,
+        1.3
+      ],
+      "color": [
+        0.38,
+        0.34,
+        0.26
+      ]
+    }
+  ],
+  "hidden_events": [],
+  "dock_failures": 0,
+  "show_debug_markings": false,
+  "camera_eye": [
+    12.0,
+    -14.0,
+    25.0
+  ],
+  "camera_target": [
+    4.25,
+    0.0,
+    0.2
+  ],
+  "overview_focal_length": 35.0,
+  "light_intensity": 850.0,
+  "evaluation": {
+    "visibility": "private_scoring_truth_never_controller_input",
+    "bounds_xy": [
+      -3.5,
+      -5.0,
+      12.0,
+      5.0
+    ],
+    "entry_opening": {
+      "plane_x": 0.0,
+      "y_range": [
+        -0.9,
+        0.9
+      ],
+      "clear_height_m": 2.2
+    },
+    "regions": {
+      "courtyard": [
+        -3.4,
+        -1.9,
+        -0.1,
+        1.9
+      ],
+      "entry_hall": [
+        0.1,
+        -4.9,
+        3.9,
+        4.9
+      ],
+      "central_passage": [
+        4.1,
+        -1.0,
+        11.9,
+        1.0
+      ],
+      "north_room": [
+        4.1,
+        1.2,
+        11.9,
+        4.9
+      ],
+      "south_room": [
+        4.1,
+        -4.9,
+        11.9,
+        -1.2
+      ]
+    },
+    "scope": "Ground-truth coverage diagnostics only; never an online stopping oracle."
+  }
+}

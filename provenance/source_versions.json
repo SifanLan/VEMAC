@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "continuous_source": "Recorded implementation from the nine-run model comparison",
+  "frozen_continuous_python_file_count": 79,
+  "frozen_continuous_files_unchanged": true,
+  "files": [
+    {
+      "path": "mission_sim/__init__.py",
+      "sha256": "3cad1a02f8a428aaffe7628d5c6fef8334cd21ae03fd91014d2ba9e2fd537eb0",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/ab_stationary_control.py",
+      "sha256": "63724b665ff3ce36b05ae0ce67b8993ac0e47e4b5fdb7461f79ed9d5bc1089e4",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/agent_runtime.py",
+      "sha256": "870feaa274faccf288f77dffe1bb9532a0c33bbfb581e2dd90a5b396c60d032c",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/arena_environment.py",
+      "sha256": "59c42ab5590b577b628198e607401b60aea2142e0e68ba45e649f6282458f8c5",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/camera_framing.py",
+      "sha256": "1c2a141ce018d3f30698930463e19b6bbd9d0781c1d16e34a01edb74bab6d8ac",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/collision_identity.py",
+      "sha256": "068b93dd6d811f267cdd70cacda7405ef8ebed23580966c0d2261229cf037910",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/configuration_planner.py",
+      "sha256": "d7119795b617e8664fb27481d55730f794db0b008645f428d56c19c6bac1a45d",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/configuration_space.py",
+      "sha256": "0ee5db49036d3d359d745d3f57838cdf19d768e2fc70b8709bf3030a4d35a76a",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/controllers.py",
+      "sha256": "9c6cceb548a8d8a0a563a1b1b2dc8ffa072db903731c05d34879667d3640ed04",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/cooperative_observation.py",
+      "sha256": "069ac43544cac982eb3ec600b2e84cefd110e71857f3f331aea8eea744761761",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/core.py",
+      "sha256": "7adc7df251015aa7c67169ca0d7948dc2c140fe8e130dd0859353f3524d1f9dd",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/corridor_axis.py",
+      "sha256": "582b1327692a18b8113ab367cbf90847c17dc875ad8807b94f12dfb92aa52af8",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/corridor_geometry.py",
+      "sha256": "b59d3a3d715300c2c63f4cc57480dffa9e1b4882f39a4f0e6f25edb6e14d52a3",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/corridor_velocity_control.py",
+      "sha256": "a6efecfd32c1f25bb6ce879c9314c0099b0be03c9d95c580eccf9757ab1e80a9",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/decision_frequency.py",
+      "sha256": "39b7d58876cac19950992d8de1ba333d70d630776e84eef2a7b5456465f1ef2b",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/depth_geometry.py",
+      "sha256": "a2c738373a272b68cbb3efe5d16924f55376e943dfb8cd8058264c706d2be707",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/docking_geometry.py",
+      "sha256": "aaee1ec84ee3922e6609af3edd2fb15b86e841853727ed587f5f9a890425b32e",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/docking_posture.py",
+      "sha256": "92a5ef5799d4a0cd0750e43bec59d88f146d152ac2da730b9f68fdbab8ac84bf",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/elevation_map.py",
+      "sha256": "1a9a913a680c8c42ce19bcf026560c0bc143aa125c85ec8be285d00724c37b53",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/execution_ledger.py",
+      "sha256": "341c0aac84181059e9c2244d64d4c280337d6399ba2755d9ca2bd5d3347dcc62",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/exploration_actions.py",
+      "sha256": "fcf06ed6782a3346b17915869db8172722ed4aa14602cf207e747fc2f519fbd5",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/exploration_controller.py",
+      "sha256": "9ce1fe833ec5acdc488980b0d599210da75b0c97fb2f42b01f5d3da49f40c629",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/exploration_map.py",
+      "sha256": "8300260dece814ecccdc8af029dbdd870266d982cd09bd724d1475c7319e4c91",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/exploration_runtime.py",
+      "sha256": "71ec2bc3b89b4a2b323311e100d3ea63ac50a0edd3b1e4bbdda19e9f07fa8a65",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/flexible_controller.py",
+      "sha256": "d4648bf1759be815e65bc4e0963777f4b8076ec6445a570d9cad148b7f6326df",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/flexible_runtime.py",
+      "sha256": "f8cb9d19d1139106327ceae756b34502fd991560a183f302f6dc2bbebcefb612",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/flexible_world.py",
+      "sha256": "14055b44e1541ef88c8fef296fc6e859c1ff9107c8b039a2a66ea95d02a24e07",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/grounded_controller.py",
+      "sha256": "be8aff6aa572a8d1d1a3f83126dfdadc1aa80dc4014a90ce29cec0bd683b4001",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/grounded_runtime.py",
+      "sha256": "1a7d043acf6d9181f0a29f329a9350619b87cd462198bd4f77d268b323bb2d1b",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/inspection_scene.py",
+      "sha256": "4ee77319f52eaa42fd608303f1c40113d5eb79f7b6beb849a61a357cae25d3ac",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/isaac_dashboard.py",
+      "sha256": "8e135e2f00989fc8fe3580fa75ba283c393973462d2cdb59ae9034ef1610c948",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/isaac_motion.py",
+      "sha256": "5e155ce5874bf288d968006bebc9ada290912cea8cf2c37ce716a031cb0589b3",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/isaac_scene.py",
+      "sha256": "c725cc6aeb6c1bfc3d4da91f7f96c54e6bff5bd5af0c206a98dc43cfec39a1c4",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/isaac_sensors.py",
+      "sha256": "602d363909e6e9dba257271dea7b26332bbcb167149bed16e02bf2d0936aaef6",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/live_runtime.py",
+      "sha256": "6724b09cfb587bd5ebeb47e92ef0a4125c99bc2f68a588471035da6dd094d625",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/llm.py",
+      "sha256": "09a924d75cac54fc9d7b723119ef895a1dabf788b638e0d32c4e11054d6f27d0",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/model_faults.py",
+      "sha256": "5a994795a749f8aa5ed2e4e6f72b0976d9e719d8242196d0fb3aa276a6e755e2",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/motion_fixture_validation.py",
+      "sha256": "3ce4716cc16731c48315cb53d471f44c276d0ed89766c122c29522f5bbfb5ea7",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/motion_skill_runtime.py",
+      "sha256": "58b795bc2064097a110926791c4fd1063a445a93cc01534b2a4be409fd1994c4",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/motion_skills.py",
+      "sha256": "5db5651ce33d7b821a84ba4d5edbc8f56c9248f2438d23e62d73f39466bf9629",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/nav2_backend.py",
+      "sha256": "05cd52167106e26f253de3d7a64c22df4719ee44a1f679c29e08deaf581e2d38",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/navigation_execution.py",
+      "sha256": "21d1432aea77c05b61055bcc2794b2b444a3d706c71be4d10993ca413b63e991",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/navigation_goals.py",
+      "sha256": "9dfc015124d5790da1379d44c928d117128c4f6f074abec176e98584488d4c1f",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/observation_goals.py",
+      "sha256": "8ede2bcc0446291c4826bca50f68f71dceafa68665a4dcd18484488025bf3d37",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/observed_corridor_audit.py",
+      "sha256": "d437a510398b8190093751abc6662e5e7fd0ea64163fcb72a88a69ecfa2b38de",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/observed_corridor_runtime.py",
+      "sha256": "48e51b1839907740d0eea1247735f02dfc6ec68ed8eae06b9ec0b6c5857c401e",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/observed_free_places.py",
+      "sha256": "ced83aa9cc81f409fd3c874219b1063bc8cfa3cac48ce2a44145cfd7778d46aa",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/observed_motion_guards.py",
+      "sha256": "0b6b0fe5de7b4da8a583119ef93fbee07b2bbcceac1764b6eed3d30e493ecacc",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/orchestration.py",
+      "sha256": "dc528e7d741b124b119f21ca0dd31d3c150b5a254b1dc50b724ab2b1719c0a37",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/perception.py",
+      "sha256": "bf34e90cd3ebc07affe210b7cb5d3141d88127f3695845e7e04441e9d3167152",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/pointcloud_recording.py",
+      "sha256": "03f128891443c6ae71c12417db304a7e188c1fb49ca2cf2a013d12844925d448",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/prompt_projection.py",
+      "sha256": "8a0329e55b9b678699f2052f9eec8a01b530a3654c6a9762e725a52ff865a4d8",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/reconfiguration_workflow.py",
+      "sha256": "3b9f78ea98f6e3d46d7a50ed477ca049d59e45b1b81739e0a0fffa1ac73ccaaa",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/replay.py",
+      "sha256": "6584883d89cb41f06a270eef0a720d956e8b40aa7c9ce4e450674a3a1cafb85d",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/research_protocol.py",
+      "sha256": "050d884828fa44ff09eec5be6427cd783dad6314f450af85c477e3d0c209e635",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/research_terrain_runtime.py",
+      "sha256": "4a2942705d3b08d2a98133f4313fd874961b709a42125b62aacf0a256ed2261b",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/robot_skill_services.py",
+      "sha256": "1746a598c5da0547fc7a30991349378fd3ceaabe0ed7f415cc99e53c081e9d19",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/room_mission.py",
+      "sha256": "e8c1b4f5153e709ae34211a20ae4887137ffc736db769f744851d2e760c539b3",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/runner.py",
+      "sha256": "f46b477c6ebeeaac672015247ce950c9a63bb4cf2e1e2c94e6749c6bf692c5ec",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/scenarios.py",
+      "sha256": "081f2f9399325423f3eff6178a97f8a6fda5fd4448b2224ec283a2e7c66af279",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/semantic_detector.py",
+      "sha256": "eb65a6fca6af6b3559b41eec27f2d1f1281478a382f5d24e6355db908bb1f8c5",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/semantic_geometry.py",
+      "sha256": "010d8a572eed87379f1a5c0c7a4c3db4bf0c240d30532f72fac2a1eabd0ec04e",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/semantic_mapping.py",
+      "sha256": "77cb1e0e9a609adbbdf40d0b7f769db0945901f77eb38406516ad95ce7fd4c2c",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/semantic_scene_graph.py",
+      "sha256": "99263e045a771c6bb6e536889183987a11c6634fc477f677bccca3c646c8b3f9",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/shared_environment_service.py",
+      "sha256": "a8c9857a1af2add3ac6981797f589f625c628d2d3bca6fbc402c38782cdc9aa7",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/skill_capabilities.py",
+      "sha256": "7c038d4907733e1a4adaa6923db8d7e796c0a755325bfec3010c6fdc62277316",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/skill_routes.py",
+      "sha256": "0d441ee526e95fb9c89e9bb263c772630d425a13a4fb97168b853f03766f3475",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/skill_sequence_controller.py",
+      "sha256": "8526517ccf2231bfd4acf95e4d169a827a23a8df6bfa23f2ed2e62d611739b43",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/stair_geometry.py",
+      "sha256": "28c3db0672f1c126d1c68b1f3bbbd0429e0bb26fafad81052fdd00f17d588295",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/support_surfaces.py",
+      "sha256": "e28c0cc4f2249d858d21514557d4b288bdbc74dc5f4d096b7f6212f8bf423f2e",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/support_union_geometry.py",
+      "sha256": "15fb47e6bf3787696eb68985a96fea5e480f0c46a4223ce621c957eda7d446b4",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/task_graph.py",
+      "sha256": "134e9832cbe478ae0f43c816de140e80cfb2dbec6395e786c59266e04db6572b",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/task_perception.py",
+      "sha256": "eea95ab8432fca6ea83fef54cc8b4f0887500463ee27092d6b580325da0e0c3b",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/topology_state.py",
+      "sha256": "ed9d2ae8c4836b85da18077c2851f009a8ac5dea3eaaac480a0ed66cbee9f8fc",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/video.py",
+      "sha256": "010d360cfc2c3ca6b43cbbf50216af3536f31cb715359088a87c00d6f161066a",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/visited_places.py",
+      "sha256": "2b9e6a7da35ef2e4e01aa8a2e7c7c936ae32e1e5b7fa563b89c6799c4f797c83",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/visual_inspection.py",
+      "sha256": "4bb11dd62d03e5b62d21f4507c4908643988b33e7c45ee3120060a114e44dfb7",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/wheel_path_tracking.py",
+      "sha256": "ba5baeb085a68558de6eb5eeb0c5d9c0ab733f98e6f3dbc977c21b6ebec21250",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "scripts/run_multi_agent_isaac.py",
+      "sha256": "e91ec934477a3cc4b5d3b9c4ffe49c82f8616fec05abac7077d76b954d3eec28",
+      "source": "continuous_mission_v1"
+    },
+    {
+      "path": "mission_sim/exploration_benchmark.py",
+      "sha256": "52890e8dcbb27c96619d3e1539d248400b8738f70fc2f11964f64be29e087dba",
+      "source": "paired_exploration_v1"
+    },
+    {
+      "path": "mission_sim/exploration_benchmark_metrics.py",
+      "sha256": "328de64016ef40b052053be92798cbf781f015904c7fe1abd82025ad72ff465b",
+      "source": "paired_exploration_v1"
+    },
+    {
+      "path": "experiments/paired_exploration/exploration_runtime.py",
+      "sha256": "407bfc5fedb1f12cf3e5297889072d2879c241952c846fd3172c48675c9d859b",
+      "source": "paired_exploration_v1"
+    }
+  ]
+}

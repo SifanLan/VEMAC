@@ -1,0 +1,11 @@
+# Install in an existing Python 3.11 Isaac Sim 5.1 / Isaac Lab 2.3 environment.
+# torch 2.7.0 + torchvision 0.22.0 must match the chosen CUDA build.
+numpy==1.26.0
+Pillow==11.3.0
+onnxruntime==1.26.0
+httpx==0.28.1
+imageio-ffmpeg==0.6.0
+opencv-python-headless==4.11.0.86
+transformers==5.5.0
+huggingface-hub>=0.34,<2
+matplotlib>=3.8,<4

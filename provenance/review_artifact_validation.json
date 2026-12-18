@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "checks": {
+    "recorded_result_reproduction": "passed: nine mission runs and ten pairs",
+    "focused_interface_and_evaluation_tests": "14 passed",
+    "abstract_coordination_example": {
+      "success": true,
+      "objectives": "3/3",
+      "model_requests": 0
+    },
+    "frozen_continuous_source": "79 Python files byte-identical",
+    "capability_catalogue": "20 embedded trials validated",
+    "robot_and_policy_identity": "source bytes and control fingerprints preserved",
+    "onnx_interfaces": "three networks passed CPU finite-output checks",
+    "mission_launcher": "recorded arguments checked; prepare-only plan passed",
+    "paired_launcher": "ten exact centers, seeds, budgets and historical within-pair orders checked",
+    "anonymity_and_credentials": "allowed text files and model metadata checked"
+  },
+  "execution_scope": "No new Isaac physical mission or billable model request was executed while assembling this artifact."
+}

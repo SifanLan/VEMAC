@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "scope": "Byte-exact source URDF and referenced local STL files; imported USD caches are excluded.",
+  "files": [
+    {
+      "file": "d1/urdf/robot.urdf",
+      "bytes": 24670,
+      "sha256": "6a225e1d0bd5b21d11ba811f3fe5c076ad54b254b59cb7274f8ca9963e4fefb4"
+    },
+    {
+      "file": "d1h/meshes/L_calf.STL",
+      "bytes": 731084,
+      "sha256": "e3389a611c0869b002c9ad6c92e5967367e585f31ce67887b47d95f85210599b"
+    },
+    {
+      "file": "d1h/meshes/L_foot.STL",
+      "bytes": 1512884,
+      "sha256": "afc74ac83c9286f9d201d43dfc682195895a678464e5f8564763b071368d9eeb"
+    },
+    {
+      "file": "d1h/meshes/L_hip.STL",
+      "bytes": 2066984,
+      "sha256": "6bd4d237b585fce86dc97d0d6f52b10811588f9b9fe2b2de8a74763c33f41d90"
+    },
+    {
+      "file": "d1h/meshes/L_thigh.STL",
+      "bytes": 2605884,
+      "sha256": "c804473b99df48fe293a7d37e89096313c5421ffbeb1b0141130bfb0ceb4b2ee"
+    },
+    {
+      "file": "d1h/meshes/R_calf.STL",
+      "bytes": 731184,
+      "sha256": "71c9d33c49b3fcf0ce6aecee4f8407dc9872a1d6f8340705ac43df7154f7966b"
+    },
+    {
+      "file": "d1h/meshes/R_foot.STL",
+      "bytes": 1545084,
+      "sha256": "11f49126b3fec371ce1277556828a1517309347d777907b57567a50e807dba1f"
+    },
+    {
+      "file": "d1h/meshes/R_hip.STL",
+      "bytes": 2073184,
+      "sha256": "91751fa14272761ce4176cfb50cefde6397e43cd639ed5a5dc94d64d3b6f69d1"
+    },
+    {
+      "file": "d1h/meshes/R_thigh.STL",
+      "bytes": 2612484,
+      "sha256": "8d5e6772757f64cb691e8f595f914c5b3acf36295d59e3c1c72543f86302ce4b"
+    },
+    {
+      "file": "d1h/meshes/base_link.STL",
+      "bytes": 4928784,
+      "sha256": "d13fd7d3a7924e988b957008617744c44de73fbb39b43f3483fbcda989efd92a"
+    },
+    {
+      "file": "d1h/meshes/docking_Link.STL",
+      "bytes": 1834184,
+      "sha256": "afe9cfe3f8896ff3d53c8bb3b61e12727973705b21751b94c2e5148743072f2c"
+    },
+    {
+      "file": "d1h/meshes/funtion_Link.STL",
+      "bytes": 278684,
+      "sha256": "ff81ab5dda97f86c083e0410b0a836cfe438df045d25177cc7ac0215fe76fc9b"
+    },
+    {
+      "file": "d1h_front/meshes/L_calf.STL",
+      "bytes": 731084,
+      "sha256": "e3389a611c0869b002c9ad6c92e5967367e585f31ce67887b47d95f85210599b"
+    },
+    {
+      "file": "d1h_front/meshes/L_foot.STL",
+      "bytes": 1512884,
+      "sha256": "afc74ac83c9286f9d201d43dfc682195895a678464e5f8564763b071368d9eeb"
+    },
+    {
+      "file": "d1h_front/meshes/L_hip.STL",
+      "bytes": 2066984,
+      "sha256": "6bd4d237b585fce86dc97d0d6f52b10811588f9b9fe2b2de8a74763c33f41d90"
+    },
+    {
+      "file": "d1h_front/meshes/L_thigh.STL",
+      "bytes": 2605884,
+      "sha256": "c804473b99df48fe293a7d37e89096313c5421ffbeb1b0141130bfb0ceb4b2ee"
+    },
+    {
+      "file": "d1h_front/meshes/R_calf.STL",
+      "bytes": 731184,
+      "sha256": "71c9d33c49b3fcf0ce6aecee4f8407dc9872a1d6f8340705ac43df7154f7966b"
+    },
+    {
+      "file": "d1h_front/meshes/R_foot.STL",
+      "bytes": 1545084,
+      "sha256": "11f49126b3fec371ce1277556828a1517309347d777907b57567a50e807dba1f"
+    },
+    {
+      "file": "d1h_front/meshes/R_hip.STL",
+      "bytes": 2073184,
+      "sha256": "91751fa14272761ce4176cfb50cefde6397e43cd639ed5a5dc94d64d3b6f69d1"
+    },
+    {
+      "file": "d1h_front/meshes/R_thigh.STL",
+      "bytes": 2612484,
+      "sha256": "8d5e6772757f64cb691e8f595f914c5b3acf36295d59e3c1c72543f86302ce4b"
+    },
+    {
+      "file": "d1h_front/meshes/base_link.STL",
+      "bytes": 4928784,
+      "sha256": "d13fd7d3a7924e988b957008617744c44de73fbb39b43f3483fbcda989efd92a"
+    },
+    {
+      "file": "d1h_front/meshes/docking_Link.STL",
+      "bytes": 1834184,
+      "sha256": "afe9cfe3f8896ff3d53c8bb3b61e12727973705b21751b94c2e5148743072f2c"
+    },
+    {
+      "file": "d1h_front/meshes/funtion_Link.STL",
+      "bytes": 278684,
+      "sha256": "ff81ab5dda97f86c083e0410b0a836cfe438df045d25177cc7ac0215fe76fc9b"
+    },
+    {
+      "file": "d1h_front/urdf/robot.urdf",
+      "bytes": 15798,
+      "sha256": "a3fead804fd5587e08c8de8f42a9ef2f9d21b4039fe2a3e9f9608ef5160513be"
+    },
+    {
+      "file": "d1h_rear/meshes/L_calf.STL",
+      "bytes": 731084,
+      "sha256": "e3389a611c0869b002c9ad6c92e5967367e585f31ce67887b47d95f85210599b"
+    },
+    {
+      "file": "d1h_rear/meshes/L_foot.STL",
+      "bytes": 1512884,
+      "sha256": "afc74ac83c9286f9d201d43dfc682195895a678464e5f8564763b071368d9eeb"
+    },
+    {
+      "file": "d1h_rear/meshes/L_hip.STL",
+      "bytes": 2066984,
+      "sha256": "6bd4d237b585fce86dc97d0d6f52b10811588f9b9fe2b2de8a74763c33f41d90"
+    },
+    {
+      "file": "d1h_rear/meshes/L_thigh.STL",
+      "bytes": 2605884,
+      "sha256": "c804473b99df48fe293a7d37e89096313c5421ffbeb1b0141130bfb0ceb4b2ee"
+    },
+    {
+      "file": "d1h_rear/meshes/R_calf.STL",
+      "bytes": 731184,
+      "sha256": "71c9d33c49b3fcf0ce6aecee4f8407dc9872a1d6f8340705ac43df7154f7966b"
+    },
+    {
+      "file": "d1h_rear/meshes/R_foot.STL",
+      "bytes": 1545084,
+      "sha256": "11f49126b3fec371ce1277556828a1517309347d777907b57567a50e807dba1f"
+    },
+    {
+      "file": "d1h_rear/meshes/R_hip.STL",
+      "bytes": 2073184,
+      "sha256": "91751fa14272761ce4176cfb50cefde6397e43cd639ed5a5dc94d64d3b6f69d1"
+    },
+    {
+      "file": "d1h_rear/meshes/R_thigh.STL",
+      "bytes": 2612484,
+      "sha256": "8d5e6772757f64cb691e8f595f914c5b3acf36295d59e3c1c72543f86302ce4b"
+    },
+    {
+      "file": "d1h_rear/meshes/base_link.STL",
+      "bytes": 4928784,
+      "sha256": "d13fd7d3a7924e988b957008617744c44de73fbb39b43f3483fbcda989efd92a"
+    },
+    {
+      "file": "d1h_rear/meshes/docking_Link.STL",
+      "bytes": 1834184,
+      "sha256": "afe9cfe3f8896ff3d53c8bb3b61e12727973705b21751b94c2e5148743072f2c"
+    },
+    {
+      "file": "d1h_rear/meshes/funtion_Link.STL",
+      "bytes": 278684,
+      "sha256": "ff81ab5dda97f86c083e0410b0a836cfe438df045d25177cc7ac0215fe76fc9b"
+    },
+    {
+      "file": "d1h_rear/urdf/robot.urdf",
+      "bytes": 15804,
+      "sha256": "f466fff0ed33b0104624c4169730d0edced3240ffd549120780484e897c9d35d"
+    }
+  ]
+}
