@@ -39,6 +39,7 @@ The paper's physical mission uses the Isaac entry point.
 
 ```bash
 python -m evaluation.reproduce_tables --output-dir results
+python -m pip install -r requirements/core.txt
 python -m unittest discover -s tests -v
 ```
 
@@ -46,6 +47,9 @@ The evaluator reads the bundled measurements and emits CSV and JSON tables. It
 reproduces the 71.24% versus 83.92% mean coverage comparison and the nine-run
 mission table, including completion, timing, and inference accounting. See
 [metric definitions and expected values](docs/RESULTS.md).
+
+The agent-context and shared-environment checks additionally use NumPy through
+`requirements/core.txt`. They make no model calls and require no simulator.
 
 ## Physical simulation
 

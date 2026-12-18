@@ -21,6 +21,15 @@ The demonstration writes `record.json`, `metrics.json`, `events.jsonl`,
 roadmap actions illustrate coordination; physical episodes use Isaac. See
 [RESULTS.md](RESULTS.md) for the recorded tables and metric definitions.
 
+The full core test suite also exercises the agent-context and shared-environment
+modules, which use NumPy. Install this lightweight dependency before running
+those checks:
+
+```bash
+python -m pip install -r requirements/core.txt
+python -m unittest discover -s tests -v
+```
+
 ## Isaac environment
 
 Physical simulation uses Python 3.11, Isaac Sim 5.1.0, and Isaac Lab release
